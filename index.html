@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Goodbye BUCC Panel 25</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+        /* Custom scrollbar for a polished look */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #0a0a0a; 
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #333; 
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #0ea5e9; 
+        }
+    </style>
+</head>
+<body class="bg-neutral-950 text-neutral-400 font-sans antialiased selection:bg-sky-500 selection:text-white">
+
+    <!-- NAVBAR -->
+    <nav class="fixed w-full z-50 bg-neutral-950/80 backdrop-blur-md border-b border-white/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Logo -->
+                <div class="flex-shrink-0 flex items-center gap-2 cursor-pointer">
+                     
+                    <span class="font-bold text-xl text-white tracking-widest uppercase">Panel<span class="text-sky-500">2025</span></span>
+                </div>
+                
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex space-x-10 items-center">
+                    <a href="#gallery" class="text-sm font-medium text-neutral-400 hover:text-sky-400 tracking-wide transition duration-300 uppercase">Gallery</a>
+                    <a href="/tst.html" class="text-sm font-medium text-neutral-400 hover:text-sky-400 tracking-wide transition duration-300 uppercase">Testimonials</a>
+                    
+ 
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <div class="md:hidden flex items-center">
+                    <button class="text-neutral-400 hover:text-white focus:outline-none">
+                        <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 6h16M4 12h16M4 18h16"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- MAIN CONTENT CONTAINER -->
+    <main class="pt-32 pb-20">
+
+        <!-- SECTION 1: 8 PHOTOS TOP TO DOWN -->
+        <section id="gallery" class="max-w-3xl mx-auto px-6">
+            
+            <!-- Header -->
+            <div class="text-center mb-20">
+                <h2 class="text-4xl md:text-5xl font-light text-white mb-4 tracking-tight">Achievements</h2>
+                <div class="h-1 w-20 bg-sky-500 mx-auto rounded-full opacity-80"></div>
+                <p class="mt-4 text-neutral-500 text-sm tracking-widest uppercase">By Panel 2025</p>
+            </div>
+
+            <div class="flex flex-col gap-16">
+                
+                <!-- Photo Item 1 -->
+                <div class="group relative">
+                    <!-- Image Container with Highlight Border Logic -->
+                    <div class="relative overflow-hidden rounded-sm shadow-2xl shadow-black border border-white/20 hover:border-sky-500 transition-all duration-500 aspect-[16/9] hover:shadow-[0_0_25px_rgba(14,165,233,0.15)]">
+                        <img src="494196374_1519834789215364_8413967772551768973_n.jpg" alt="Landscape" class="w-full h-full object-cover transform group-hover:scale-105 transition duration-700 ease-out grayscale-[20%] group-hover:grayscale-0">
+                        <!-- Overlay -->
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-60 group-hover:opacity-80 transition duration-500"></div>
+                    </div>
+ 
+                </div>
+
+                <!-- Photo Item 2 -->
+                <div class="group relative">
+                    <div class="relative overflow-hidden rounded-sm shadow-2xl shadow-black border border-white/20 hover:border-sky-500 transition-all duration-500 aspect-[16/9] hover:shadow-[0_0_25px_rgba(14,165,233,0.15)]">
+                        <img src="495221533_1525471318651711_7674623198736445683_n.jpg" alt="Canyon" class="w-full h-full object-cover transform group-hover:scale-105 transition duration-700 ease-out grayscale-[20%] group-hover:grayscale-0">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-60 group-hover:opacity-80 transition duration-500"></div>
+                    </div>
+ 
+                </div>
+
+                <!-- Photo Item 3 -->
+                <div class="group relative">
+                    <div class="relative overflow-hidden rounded-sm shadow-2xl shadow-black border border-white/20 hover:border-sky-500 transition-all duration-500 aspect-[16/9] hover:shadow-[0_0_25px_rgba(14,165,233,0.15)]">
+                        <img src="495304454_1525721855293324_7607650140431041625_n.jpg" alt="Nature" class="w-full h-full object-cover transform group-hover:scale-105 transition duration-700 ease-out grayscale-[20%] group-hover:grayscale-0">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-60 group-hover:opacity-80 transition duration-500"></div>
+                    </div>
+ 
+                </div>
+
+                <!-- Photo Item 4 -->
+                <div class="group relative">
+                    <div class="relative overflow-hidden rounded-sm shadow-2xl shadow-black border border-white/20 hover:border-sky-500 transition-all duration-500 aspect-[16/9] hover:shadow-[0_0_25px_rgba(14,165,233,0.15)]">
+                        <img src= "517033375_1581259929739516_8146667268878265328_n (1).jpg" alt="Architecture" class="w-full h-full object-cover transform group-hover:scale-105 transition duration-700 ease-out grayscale-[20%] group-hover:grayscale-0">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-60 group-hover:opacity-80 transition duration-500"></div>
+                    </div>
+ 
+                </div>
+
+                <!-- Photo Item 5 -->
+                <div class="group relative">
+                    <div class="relative overflow-hidden rounded-sm shadow-2xl shadow-black border border-white/20 hover:border-sky-500 transition-all duration-500 aspect-[16/9] hover:shadow-[0_0_25px_rgba(14,165,233,0.15)]">
+                        <img src= "526981399_1601553097710199_3618572960626343647_n.jpg" alt="Dog" class="w-full h-full object-cover transform group-hover:scale-105 transition duration-700 ease-out grayscale-[20%] group-hover:grayscale-0">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-60 group-hover:opacity-80 transition duration-500"></div>
+                    </div>
+ 
+                </div>
+
+                <!-- Photo Item 6 -->
+                <div class="group relative">
+                    <div class="relative overflow-hidden rounded-sm shadow-2xl shadow-black border border-white/20 hover:border-sky-500 transition-all duration-500 aspect-[16/9] hover:shadow-[0_0_25px_rgba(14,165,233,0.15)]">
+                        <img src="528459023_1601553547710154_4226054273896381913_n.jpg" alt="City" class="w-full h-full object-cover transform group-hover:scale-105 transition duration-700 ease-out grayscale-[20%] group-hover:grayscale-0">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-60 group-hover:opacity-80 transition duration-500"></div>
+                    </div>
+  
+                </div>
+
+                <!-- Photo Item 7 -->
+                <div class="group relative">
+                    <div class="relative overflow-hidden rounded-sm shadow-2xl shadow-black border border-white/20 hover:border-sky-500 transition-all duration-500 aspect-[16/9] hover:shadow-[0_0_25px_rgba(14,165,233,0.15)]">
+                        <img src="539278356_1619413459257496_8635391225883342663_n.jpg" alt="Castle" class="w-full h-full object-cover transform group-hover:scale-105 transition duration-700 ease-out grayscale-[20%] group-hover:grayscale-0">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-60 group-hover:opacity-80 transition duration-500"></div>
+                    </div>
+  
+                </div>
+
+                <!-- Photo Item 8 -->
+                <div class="group relative">
+                    <div class="relative overflow-hidden rounded-sm shadow-2xl shadow-black border border-white/20 hover:border-sky-500 transition-all duration-500 aspect-[16/9] hover:shadow-[0_0_25px_rgba(14,165,233,0.15)]">
+                        <img src="623298179_1759550205243820_2873840783773231273_n.jpg" alt="Flowers" class="w-full h-full object-cover transform group-hover:scale-105 transition duration-700 ease-out grayscale-[20%] group-hover:grayscale-0">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-60 group-hover:opacity-80 transition duration-500"></div>
+                    </div>
+ 
+                </div>
+                                <!-- Photo Item 8 -->
+                <div class="group relative">
+                    <div class="relative overflow-hidden rounded-sm shadow-2xl shadow-black border border-white/20 hover:border-sky-500 transition-all duration-500 aspect-[16/9] hover:shadow-[0_0_25px_rgba(14,165,233,0.15)]">
+                        <img src="Enque 25.jpg" alt="Flowers" class="w-full h-full object-cover transform group-hover:scale-105 transition duration-700 ease-out grayscale-[20%] group-hover:grayscale-0">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-60 group-hover:opacity-80 transition duration-500"></div>
+                    </div>
+ 
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+ 
+
+</body>
+</html>
